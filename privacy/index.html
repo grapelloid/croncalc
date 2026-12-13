@@ -32,14 +32,14 @@
   <section class="doc page-head" data-enter>
     <p class="eyebrow"><span class="m get">0 0 * * *</span> /privacy</p>
     <h1>Your expressions <em>stay on your device</em></h1>
-    <p class="lede">CronCalc collects no personal data. There is no account, no analytics and no tracking, and the app never connects to the internet.</p>
-    <p class="updated">Effective December 9, 2026</p>
+    <p class="lede">CronCalc collects no personal data. There is no account, no analytics and no tracking. The cron tools work offline; only Secure Connection, the built-in VPN, uses the network, and only while you have it on.</p>
+    <p class="updated">Effective December 13, 2026</p>
   </section>
 
   <div class="doc prose">
     <div class="facts">
       <div class="card"><b>0</b><span>accounts or sign-ins</span></div>
-      <div class="card"><b>0</b><span>network requests</span></div>
+      <div class="card"><b>0</b><span>network requests from the cron tools</span></div>
       <div class="card"><b>10</b><span>recent expressions, on your device only</span></div>
     </div>
 
@@ -49,12 +49,22 @@
     <h2>What we collect</h2>
     <p><strong>Nothing.</strong> We do not collect, receive, store, sell or share any personal data. CronCalc has no sign-up, contains no analytics, advertising or tracking code, and does not track you across other apps or websites.</p>
 
+    <h2>Secure Connection (VPN)</h2>
+    <p>Secure Connection is a VPN built into CronCalc. It is off until you turn on <strong>Protection</strong>. While it is on:</p>
+    <ul>
+      <li>All of your device's internet traffic is encrypted and sent through one of the VPN servers that CronCalc uses. Websites and services then see the server's IP address instead of yours.</li>
+      <li>The VPN servers are run for us by an infrastructure provider. To carry your traffic, they necessarily handle technical connection data, such as your IP address, the time of the connection and the amount of data. We do not receive your browsing history, the contents of your traffic or the sites you visit, and we do not sell or share any of it.</li>
+      <li>When you turn it on, CronCalc briefly connects to each server to find the fastest, and shows the address of the server in use.</li>
+    </ul>
+    <p>Traffic to a website protected with HTTPS stays encrypted end to end, as it is without a VPN. Turn Protection off at any time to stop using the VPN; the VPN configuration can be removed in Settings › General › VPN &amp; Device Management.</p>
+
     <h2>What stays on your device</h2>
     <p>To make the app useful, CronCalc saves the following in its private storage on your device:</p>
     <ul>
       <li><strong>The expression you are reading</strong></li>
       <li><strong>Recent expressions:</strong> your last 10</li>
       <li><strong>The time zone</strong> you picked for next runs</li>
+      <li><strong>The VPN settings:</strong> the server list and the address of the last server used</li>
     </ul>
     <p>This data never leaves your device through CronCalc. Like other app data, it can be included in your device backups to iCloud or your computer, depending on your backup settings. Deleting CronCalc removes all of its data.</p>
 
