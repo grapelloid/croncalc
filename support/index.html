@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Support · CronCalc</title>
-<meta name="description" content="Help with reading cron and Quartz expressions in CronCalc for iPhone and iPad.">
+<title>Support · Vantly</title>
+<meta name="description" content="Help with reading cron and Quartz expressions in Vantly for iPhone and iPad.">
 <meta name="theme-color" content="#0F1113">
-<meta property="og:title" content="Support · CronCalc">
-<meta property="og:description" content="Help with reading cron and Quartz expressions in CronCalc for iPhone and iPad.">
+<meta property="og:title" content="Support · Vantly">
+<meta property="og:description" content="Help with reading cron and Quartz expressions in Vantly for iPhone and iPad.">
 <meta property="og:type" content="website">
 <link rel="icon" href="../assets/icon.png">
 <link rel="stylesheet" href="../assets/site.css">
@@ -19,7 +19,7 @@
   <div class="wrap">
     <a class="brand" href="../">
       <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#0F1113" stroke-width="2.6" stroke-linecap="round"><path d="M12 4v8l5 3"/><circle cx="12" cy="12" r="9"/></svg></span>
-      croncalc
+      vantly
     </a>
     <nav class="nav" aria-label="Site">
       <a href="./" aria-current="page">Support</a>
@@ -31,15 +31,15 @@
 <main id="main">
   <section class="doc page-head" data-enter>
     <p class="eyebrow"><span class="m get">0 30 9 ? * 2#1</span></p>
-    <h1>CronCalc <em>support</em></h1>
-    <p class="lede">Help with reading cron expressions, Quartz syntax and next-run times in CronCalc for iPhone and iPad.</p>
+    <h1>Vantly <em>support</em></h1>
+    <p class="lede">Help with reading cron expressions, Quartz syntax and next-run times in Vantly for iPhone and iPad.</p>
   </section>
 
   <div class="doc prose">
     <div class="card contact">
       <div>
         <h2>Report a problem or ask a question</h2>
-        <p>Open an issue on GitHub with your iOS version, the expression you entered and what you expected CronCalc to say.</p>
+        <p>Open an issue on GitHub with your iOS version, the expression you entered and what you expected Vantly to say.</p>
       </div>
       <a class="btn" href="https://github.com/grapelloid/croncalc/issues/new">Open an issue
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
@@ -49,15 +49,15 @@
     <h2>Common questions</h2>
     <div class="faq">
       <details>
-        <summary>Which formats does CronCalc understand?</summary>
+        <summary>Which formats does Vantly understand?</summary>
         <div class="answer">
           <p><strong>Classic cron</strong> with 5 fields (minute, hour, day of month, month, day of week), as used by crontab, Kubernetes CronJobs and GitHub Actions, plus the macros <code>@yearly</code>, <code>@monthly</code>, <code>@weekly</code>, <code>@daily</code> and <code>@hourly</code>.</p>
-          <p><strong>Quartz and Spring</strong> with 6 or 7 fields: seconds first and an optional year last, with <code>?</code>, <code>L</code>, <code>W</code> and <code>#</code>. CronCalc detects the format from the number of fields.</p>
+          <p><strong>Quartz and Spring</strong> with 6 or 7 fields: seconds first and an optional year last, with <code>?</code>, <code>L</code>, <code>W</code> and <code>#</code>. Vantly detects the format from the number of fields.</p>
         </div>
       </details>
       <details>
         <summary>Why does a day match when only one of the day fields fits?</summary>
-        <div class="answer"><p>That is how classic cron works. When both day of month and day of week are restricted, for example <code>0 0 1 * 1</code>, the job runs when <em>either</em> matches: on the 1st of the month and on every Monday. Quartz is different: one of the two must be <code>?</code>, and CronCalc follows each format's rules.</p></div>
+        <div class="answer"><p>That is how classic cron works. When both day of month and day of week are restricted, for example <code>0 0 1 * 1</code>, the job runs when <em>either</em> matches: on the 1st of the month and on every Monday. Quartz is different: one of the two must be <code>?</code>, and Vantly follows each format's rules.</p></div>
       </details>
       <details>
         <summary>Which time zone are the next runs shown in?</summary>
@@ -69,7 +69,7 @@
       </details>
       <details>
         <summary>Where is my history stored, and how do I delete it?</summary>
-        <div class="answer"><p>CronCalc keeps your last 10 expressions on your device only. Touch and hold an entry in Recent to remove it. Deleting the app removes all of its data. See the <a class="link" href="../privacy/">privacy policy</a>.</p></div>
+        <div class="answer"><p>Vantly keeps your last 10 expressions on your device only. Touch and hold an entry in Recent to remove it. Deleting the app removes all of its data. See the <a class="link" href="../privacy/">privacy policy</a>.</p></div>
       </details>
     </div>
 
@@ -83,7 +83,7 @@
 
 <footer class="site-foot">
   <div class="wrap">
-    <span>CronCalc by DC network solutions OU</span>
+    <span>Vantly by DC network solutions OU</span>
     <nav aria-label="Footer">
       <a href="./">Support</a>
       <a href="../privacy/">Privacy</a>
