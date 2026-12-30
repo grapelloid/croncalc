@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Support · Panda Client</title>
-<meta name="description" content="Help with Secure Connection in Panda Client for iPhone and iPad.">
+<title>Support · Panda Online</title>
+<meta name="description" content="Help with Secure Connection, signing in, servers and your account in Panda Online for iPhone and iPad.">
 <meta name="theme-color" content="#0F1113">
-<meta property="og:title" content="Support · Panda Client">
-<meta property="og:description" content="Help with Secure Connection in Panda Client for iPhone and iPad.">
+<meta property="og:title" content="Support · Panda Online">
+<meta property="og:description" content="Help with Secure Connection, signing in, servers and your account in Panda Online for iPhone and iPad.">
 <meta property="og:type" content="website">
 <link rel="icon" href="../assets/icon.png">
 <link rel="stylesheet" href="../assets/site.css">
@@ -18,8 +18,8 @@
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="../">
-      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#0F1113" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/></svg></span>
-      Panda Client
+      <img class="mark" src="../assets/icon.png" width="28" height="28" alt="">
+      Panda Online
     </a>
     <nav class="nav" aria-label="Site">
       <a href="./" aria-current="page">Support</a>
@@ -31,15 +31,15 @@
 <main id="main">
   <section class="doc page-head" data-enter>
     <p class="eyebrow">Support</p>
-    <h1>Panda Client <em>support</em></h1>
-    <p class="lede">Help with Secure Connection, servers and your plan in Panda Client for iPhone and iPad.</p>
+    <h1>Panda Online <em>support</em></h1>
+    <p class="lede">Help with Secure Connection, signing in, servers and your account in Panda Online for iPhone and iPad. Secure Connection is a VPN.</p>
   </section>
 
   <div class="doc prose">
     <div class="card contact">
       <div>
         <h2>Report a problem or ask a question</h2>
-        <p>Open an issue on GitHub with your iOS version, the server you picked and what happened when you turned Secure Connection on.</p>
+        <p>Open an issue on GitHub with your iOS version, the server you picked and what happened. Issues are public: never post your email, access key, subscription link or logs with them.</p>
       </div>
       <a class="btn" href="https://github.com/grapelloid/croncalc/issues/new">Open an issue
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
@@ -49,28 +49,36 @@
     <h2>Common questions</h2>
     <div class="faq">
       <details>
+        <summary>How do I sign in?</summary>
+        <div class="answer"><p>The first screen offers three ways. <strong>Continue as guest</strong> needs no email or password, and a new device gets 5 days of Premium as a gift. <strong>Sign in with email</strong> uses your account; you can also create one there, or later in Settings › Create an account. <strong>Paste key</strong> signs in with the access key of a subscription you already have, pasted or scanned from a QR code.</p></div>
+      </details>
+      <details>
         <summary>How do I turn Secure Connection on?</summary>
-        <div class="answer"><p>Open the app and tap the round <strong>Turn on</strong> button. The first time, iOS asks you to allow a configuration: tap Allow and confirm with Face ID, Touch ID or your passcode. The button turns green and shows Connected. Tap it again to turn it off.</p></div>
+        <div class="answer"><p>Tap the round <strong>Connect</strong> button on the main screen. The first time, iOS asks you to allow a VPN configuration: tap Allow and confirm with Face ID, Touch ID or your passcode. The button then shows Connected. Tap it again to turn it off.</p></div>
       </details>
       <details>
         <summary>Which server should I pick?</summary>
-        <div class="answer"><p>Leave it on <strong>Auto</strong> and Panda Client picks the fastest server when you connect. To choose one yourself, tap a server in the list. The ping and the signal bars show how quickly each server answers; tap the gauge next to the status to check them again.</p></div>
+        <div class="answer"><p>Tap a server in the list under the button. The signal bars show how quickly each server answers; tap the gauge next to the status line to check them again. Tap and hold a server to add it to your favorites. If you do not pick one, the app chooses for you.</p></div>
       </details>
       <details>
         <summary>What does my plan include?</summary>
-        <div class="answer"><p>New users get 5 days of Premium. After that, the free plan includes 20 GB a month. The card above the server list shows which one applies and when it ends or refills. Nothing is sold in the app.</p></div>
+        <div class="answer"><p>A new device signed in as a guest gets 5 days of Premium. After that, the free plan includes free servers with a monthly traffic limit. The card above the server list shows which one applies and when it ends or renews. Nothing is sold in the app; a subscription bought elsewhere works after you sign in with email or with its access key.</p></div>
+      </details>
+      <details>
+        <summary>How do I delete my account?</summary>
+        <div class="answer"><p>Open Settings (the gear at the top right) › <strong>Delete account</strong>. The screen shows what you will lose and asks you to confirm. Deletion cannot be undone. If the service cannot delete the account at that moment, the app tells you so and signs you out; sign in later and try again, or open an issue. After a key sign-in there is no account to delete: use Sign out. See the <a class="link" href="../privacy/">privacy policy</a> for what is erased and what is kept.</p></div>
       </details>
       <details>
         <summary>Can I use my own server?</summary>
-        <div class="answer"><p>Yes. Tap the gear icon, then Custom configuration, and paste a configuration link or import a file. To go back to the built-in servers, remove your configuration there.</p></div>
+        <div class="answer"><p>Yes. Open Settings › <strong>Custom configuration</strong> and paste a configuration link or import a file. To go back to the service's servers, remove your configuration there.</p></div>
       </details>
       <details>
         <summary>A site does not open while Secure Connection is on</summary>
-        <div class="answer"><p>Try another server, or switch to Auto. If it still fails, turn Secure Connection off and on again. Some sites block traffic from shared servers; let us know which one through an issue.</p></div>
+        <div class="answer"><p>Try another server. If it still fails, turn Secure Connection off and on again, or run Settings › Connection diagnostics. Some sites block traffic from shared servers; let us know which one through an issue.</p></div>
       </details>
       <details>
-        <summary>How do I remove the configuration from my iPhone?</summary>
-        <div class="answer"><p>Open Settings › General › VPN &amp; Device Management and delete the Panda Client configuration. Deleting the app removes it too. See the <a class="link" href="../privacy/">privacy policy</a> for what the app stores.</p></div>
+        <summary>How do I remove the VPN configuration from my iPhone?</summary>
+        <div class="answer"><p>Open Settings › General › VPN &amp; Device Management and delete the Panda Online configuration. Deleting the app or your account removes it too.</p></div>
       </details>
     </div>
 
@@ -84,7 +92,7 @@
 
 <footer class="site-foot">
   <div class="wrap">
-    <span>Panda Client by DC network solutions OU</span>
+    <span>Panda Online by DC network solutions OU</span>
     <nav aria-label="Footer">
       <a href="./">Support</a>
       <a href="../privacy/">Privacy</a>
