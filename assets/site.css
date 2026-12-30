@@ -1,4 +1,4 @@
-/* Panda Client site: graphite ramp, one green accent */
+/* Panda Online site: graphite ramp, one green accent */
 :root {
   color-scheme: dark;
   --bg: #0F1113;
@@ -59,7 +59,7 @@ a { color: var(--text); text-decoration: none; }
 .site-head { border-bottom: 1px solid var(--line); }
 .site-head .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 16px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; font-size: 18px; letter-spacing: -0.01em; min-height: 44px; }
-.mark { width: 28px; height: 28px; border-radius: 8px; background: var(--lime); display: grid; place-items: center; }
+.mark { width: 28px; height: 28px; border-radius: 7px; display: block; }
 .mark svg { width: 15px; height: 15px; }
 .nav { display: flex; gap: 4px; }
 .nav a {
